@@ -24,22 +24,22 @@ client.createQuote({
 
 2. Create a policy holder
 ```javascript
-client.createPolicyHolder({
+client.createPolicyHolder(
   {type: 'id', number: '6801015800084', country: 'ZA'},
   'Erlich',
   'Bachman',
   'erlich@root.co.za',
-})
+)
 ```
 
 3. Create an application
 ```javascript
-client.createApplication({
+client.createApplication(
   'bf1ada91-eecb-4f47-9bfa-1258bb1e0055',
   'f4397823-db4a-4d6a-a06b-08e1a2a3172c',
   50000,
   '1234567890'
-})
+)
 ```
 
 4. Issue a policy
